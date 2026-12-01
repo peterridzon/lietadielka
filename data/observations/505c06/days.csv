@@ -1382,4 +1382,5 @@ day,status,provider,positions
 2026-11-27,completed,archive,1080
 2026-11-28,empty,archive,0
 2026-11-29,empty,archive,0
-2026-11-30,unavailable,archive,0
+2026-11-30,empty,archive,0
+2026-12-01,unavailable,archive,0
