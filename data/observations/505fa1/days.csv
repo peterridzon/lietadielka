@@ -686,7 +686,7 @@ day,status,provider,positions
 2026-10-31,completed,archive,393
 2026-11-01,completed,archive,0
 2026-11-02,empty,archive,0
-2026-11-03,completed,adsblol,10
+2026-11-03,completed,archive,0
 2026-11-04,empty,archive,0
 2026-11-05,completed,adsblol,2265
 2026-11-06,completed,archive,0
@@ -725,4 +725,5 @@ day,status,provider,positions
 2026-12-09,completed,archive,1076
 2026-12-10,completed,archive,1210
 2026-12-11,completed,archive,149
-2026-12-12,unavailable,archive,0
+2026-12-12,empty,archive,0
+2026-12-13,unavailable,archive,0
