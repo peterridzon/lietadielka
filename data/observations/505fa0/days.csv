@@ -736,4 +736,5 @@ day,status,provider,positions
 2026-12-20,empty,archive,0
 2026-12-21,completed,archive,953
 2026-12-22,completed,archive,336
-2026-12-23,unavailable,archive,0
+2026-12-23,empty,archive,0
+2026-12-24,unavailable,archive,0
